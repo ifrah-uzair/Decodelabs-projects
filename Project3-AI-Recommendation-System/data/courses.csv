@@ -1,0 +1,36 @@
+Course,Category,Level,Duration,Language,Rating,Price
+Python Basics,Programming,Beginner,Short,English,4.8,Free
+Advanced Python,Programming,Advanced,Long,English,4.9,Paid
+Java OOP,Programming,Intermediate,Medium,English,4.6,Paid
+C++ Fundamentals,Programming,Beginner,Medium,English,4.5,Free
+JavaScript Essentials,Programming,Beginner,Short,English,4.7,Free
+Data Structures,Programming,Intermediate,Long,English,4.8,Paid
+Algorithms Masterclass,Programming,Advanced,Long,English,4.9,Paid
+HTML & CSS,Web Development,Beginner,Short,English,4.6,Free
+React JS,Web Development,Intermediate,Medium,English,4.8,Paid
+Angular,Web Development,Intermediate,Long,English,4.5,Paid
+Laravel,Backend,Intermediate,Long,English,4.7,Paid
+Node.js,Backend,Intermediate,Medium,English,4.8,Paid
+Django,Backend,Intermediate,Medium,English,4.7,Free
+SQL Fundamentals,Database,Beginner,Short,English,4.6,Free
+MySQL Advanced,Database,Advanced,Long,English,4.8,Paid
+MongoDB,Database,Intermediate,Medium,English,4.7,Paid
+Machine Learning,AI,Intermediate,Long,English,4.9,Paid
+Deep Learning,AI,Advanced,Long,English,4.9,Paid
+Computer Vision,AI,Advanced,Long,English,4.8,Paid
+Natural Language Processing,AI,Advanced,Long,English,4.9,Paid
+Data Science,Data Science,Intermediate,Long,English,4.8,Paid
+Pandas for Data Analysis,Data Science,Beginner,Medium,English,4.7,Free
+NumPy Essentials,Data Science,Beginner,Short,English,4.6,Free
+Power BI,Data Science,Intermediate,Medium,English,4.7,Paid
+Cyber Security Basics,Cyber Security,Beginner,Medium,English,4.6,Free
+Ethical Hacking,Cyber Security,Advanced,Long,English,4.8,Paid
+Network Security,Cyber Security,Intermediate,Medium,English,4.7,Paid
+Cloud Computing,Cloud,Intermediate,Long,English,4.8,Paid
+AWS Fundamentals,Cloud,Beginner,Medium,English,4.7,Paid
+Docker & Kubernetes,DevOps,Advanced,Long,English,4.9,Paid
+Git & GitHub,DevOps,Beginner,Short,English,4.8,Free
+Linux Essentials,Operating System,Beginner,Medium,English,4.6,Free
+Flutter Development,Mobile Development,Intermediate,Long,English,4.7,Paid
+Android Development,Mobile Development,Intermediate,Long,English,4.8,Paid
+UI UX Design,Design,Beginner,Medium,English,4.6,Free
